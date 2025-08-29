@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website - Abílio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/575759b0c5.js" crossorigin="anonymous"></script>
+
+</head>
+<body> 
+
+       
+       
+    <div id="header">
+        <section class="header">
+        <img id="img" class="selected" src="images\background\background 1.jpg" alt="imagem1">
+        <img id="img" src="images\background\background 2.jpg" alt="imagem2">
+        <img id="img" src="images\background\background 3.jpg" alt="Imagem3">
+        <img id="img" src="images\background\background 4.jpg" alt="Imagem4">
+        </section>
+        <div class="container get_started">
+            <nav>
+                <img src="images/logo.png" alt="Logo" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contacts</a></li>
+                    <i class="fas fra-times" onclick="closemenu()">close</i>
+                </ul>
+                <i class="fas fa-bars" id="active" onclick="openmenu()">open</i>
+            </nav>
+            <div class="header-text">
+                <p>Desenvolvedor Web/Desktop/Mobile</p>
+                <h1>Olá!, Eu Sou <span>Abílio Aragão</span></h1>
+            </div>
+        </div>
+    </div>
+    <!----------about------------>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/background/eu.jpg" alt="user">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">Sobre</h1>
+                    <p>
+                        Nome: Abílio Mateus de Aragão. 
+                        <br/>
+                        País: Angola;<br/> Estado/Província: Luanda;<br/> Cidade: Luanda;
+                        <br/>
+                        
+                    </p>
+                    
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Habilidades</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experiência</p>
+                        <p class="tab-links" onclick="opentab('education')">Educação</p>
+                    </div>
+                    
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>Design de interfaces Web/App</li>
+                            <li><span>Desenvolvimento Web</span><br>Desenvolvimento de App Web</li>
+                            <li><span>Línguas</span><br>Inglês Fluente</li>
+                            <li><span>Línguas</span><br>Francês Básico</li>
+                            <li><span>Desenvolvimento de App</span><br>Construção de Android/IOS apps</li>
+                            <li><span>Desenvolvimento Desktop</span><br>Construção de Aplicações e Sistemas Desktop</li>
+                            <li><span>Linguagens</span><br>C#, JavaScript, C, PHP, SQL, HTML, CSS, Python, Firebase, React js, entre outras.</li>
+                            <li><span>Computadores</span><br>Manutenção e Prevenção de Computadores</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2023 - Current</span><br>Líder da Startup CSFire Technologies (Game Company).</li>
+                            <li><span>2023 - Current</span><br>CEO & Diretor Financeiro da DEFJAMCINE.</li>
+                            <li><span>2022 - Current</span><br>Freelancer.</li>
+                            <li><span>2021 - Current</span><br>Técnico de Redes e CCNA</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2023 - Current</span><br>Curso de Photoshop</li>
+                            <li><span>2021</span><br>Curso de Inglês Completo na Eric Class</li>
+                            <li><span>2020 - Current</span><br>Ensino Médio de Técnico de Informática no IMPTEL</li>   
+                            <li><span>2020</span><br>Curso de desenvolvimento Web no Coursera.</li>
+                            <li><span>2017</span><br>Informática ao olho do utilizador.</li>
+                            <li><span>2021</span><br>Curso completo de PDO.</li>
+                            <li><span>2021</span><br>Curso de Javascript EcmaScript6.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <!----------services------------>
+
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">Meus Serviços</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fas fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Criação de websites estáticos e dinâmicos, banco de dados e criação de aplicações web.</p>
+                        <a href="#">Ver Mais</a>
+                </div>
+                
+                <div>
+                    <i class="fas fa-crop-alt"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Websites ou Apps com ótimo design utibilzando habilidades de UI/UX Design.</p>
+                        <a href="#">Ver Mais</a>
+                </div>
+
+                <!--
+                 <div>
+                    <i class="fab fa-app-store"></i>
+                    <h2>App Mobile</h2>
+                    <p>Construção de aplicativos Mobile (Android / IOS) com ótimo design.</p>
+                        <a href="#">Learn more</a>
+                </div>
+                -->
+             
+                <div>
+                    <i class="fab fa-app-store"></i>
+                    <h2>Desktop</h2>
+                    <p>Construção de aplicativos Desktop com ou sem banco de dados.</p>
+                        <a href="#">Ver Mais</a>
+                </div>
+            </div>
+        </div>
+    </div>
+                
+
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">Projectos</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/Projectos/arquivo projecto 1.png" alt="work1">
+                    <div class="layer">
+                        <h3>SoundOn LandingPage</h3>
+                        <p>Esta é uma landing page para um website de músicas ou streaming com um ótimo layout e design para inspirar qualquer amante de música.
+                        </p>
+                        <!--<a href="#"><i class="fas fa-external-link-alt"></i></a>-->
+                    </div>
+                
+                </div>
+
+                <div class="work">
+                    <img src="images/Projectos/arquivo projecto 2.png" alt="work1">
+                    <div class="layer">
+                        <h3>Cronómetro em tempo Real</h3>
+                        <p>Este é um cronómetro em tempo real que ilustra bem algumas funcionalidades do JavaScript.
+                        </p>
+                        <!--<a href="#"><i class="fas fa-external-link-alt"></i></a>-->
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="images/Projectos/arquivo projecto 3.png" alt="work1">
+                    <div class="layer">
+                        <h3>Online Shopping App</h3>
+                        <p>Infinity é uma App Web para E-Commerce com uma boa responsividade e um design adequado para amantes de moda.
+                        </p>
+                        <!--<a href="#"><i class="fas fa-external-link-alt"></i></a>-->
+                    </div>
+                </div>
+            </div>
+
+            <a href="#" class="btn">Ver Mais</a>
+        </div>
+    </div>
+
+
+    <!--------------contact---------------->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Cantacte-me</h1>
+                    <p><i class="fas fa-paper-plane"></i> abilioaragao02@gmail.com</p>
+                    <p><i class="fas fa-phone-square-alt"></i> +244994722319</p>
+                    <div class="social-icons">
+                        <a href=""><i class="fab fa-facebook"></i></a>
+                        <a href=""><i class="fab fa-twitter"></i></a>
+                        <a href=""><i class="fab fa-instagram"></i></a>
+                        <a href=""><i class="fab fa-linkedin"></i></a>
+                    </div>
+
+                   <!-- <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>-->
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet" method="POST">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message"  rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright &copy; Abílio. Made with <i class="fas fa-heart"></i> by ME</p>
+        </div>
+    </div>
+
+
+  
+    <script src="js\script.js">
+
+    </script>
+ 
+
+ <script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbxS-6CQb7EKjbu5jQ4pOYQsaiwb_i1ooGyLAYrBvFSaLO9YozHrZn6D9Yw39HjPuV1K/exec'
+  const form = document.forms['submit-to-google-sheet']
+
+  const msg = document.getElementById('msg')
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHtml= "Mensagem enviada com sucesso"
+        setTimeout(function(){
+            msg.innerHtml = ""
+        }, 5000)
+        form.reset()
+      })
+      .catch(error =>{
+        msg.innerHtml= "Ocorreu um erro ! Tente novamente"
+        setTimeout(function(){
+            msg.innerHtml = ""
+        }, 5000)
+        
+      })
+  })
+</script>
+</body>
+</html>
+
